@@ -1,2 +1,2 @@
-# base_arriendos
+# ejercicios
 Datos arriendo Bogota
